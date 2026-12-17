@@ -109,11 +109,11 @@ def write_run(out: Path, as_of: str, assets, scans, state, decisions) -> Path:
     write_csv(d / "inventory_workbook.csv", iiw)
     write_csv(d / "poam_open.csv", open_rows)
     write_csv(d / "poam_closed.csv", closed_rows)
-    (d / "poam.oscal.json").write_text(json.dumps(oscal_poam(items, as_of), indent=2) + "\n")
-    (d / "decisions.json").write_text(json.dumps([asdict(x) for x in decisions], indent=2) + "\n")
+    (d / "poam.oscal.json").write_text(json.dumps(oscal_poam(items, as_of), indent=2) + "\n", newline="\n")
+    (d / "decisions.json").write_text(json.dumps([asdict(x) for x in decisions], indent=2) + "\n", newline="\n")
     scan_rows = [{"asset_id": k, "status": v.status, "reason": v.reason, "report_sha256": v.report_sha256,
                   "db_updated_at": v.db_updated_at} for k, v in sorted(scans.items())]
-    (d / "scan_coverage.json").write_text(json.dumps(scan_rows, indent=2) + "\n")
+    (d / "scan_coverage.json").write_text(json.dumps(scan_rows, indent=2) + "\n", newline="\n")
     return d
 
 
@@ -138,7 +138,7 @@ def append_ledger(out: Path, as_of: str, run_dir: Path, inputs: dict[str, Path])
              "prev": prev}
     entry["hash"] = _entry_hash(entry)
     lines.append(entry)
-    ledger.write_text("".join(json.dumps(x, sort_keys=True) + "\n" for x in lines))
+    ledger.write_text("".join(json.dumps(x, sort_keys=True) + "\n" for x in lines), newline="\n")
     return entry
 
 

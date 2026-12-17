@@ -6,7 +6,7 @@
     "action": "still-open",
     "reason": "still present in today's scan",
     "evidence": {
-      "report_sha256": "ff53d86c4340d3d88c98609798c7d12f293b12029f296df61d8a3289fdde2fb7",
+      "report_sha256": "e856dd2f4ea899167777129f6c49fd9d1c3be099744765770e517c3e2baeb78e",
       "installed": "6.1.112-122.189.amzn2023",
       "db_updated_at": "2026-12-15T00:10:00Z"
     },
@@ -19,7 +19,7 @@
     "action": "still-open",
     "reason": "still reported by the scanner; stays closed as an approved false positive",
     "evidence": {
-      "report_sha256": "ff53d86c4340d3d88c98609798c7d12f293b12029f296df61d8a3289fdde2fb7",
+      "report_sha256": "e856dd2f4ea899167777129f6c49fd9d1c3be099744765770e517c3e2baeb78e",
       "installed": "2.10.4-1.amzn2023.0.6",
       "db_updated_at": "2026-12-15T00:10:00Z"
     },
@@ -32,7 +32,7 @@
     "action": "still-open",
     "reason": "still present in today's scan",
     "evidence": {
-      "report_sha256": "fdf2895e093706d8925de030d54843419e4d67c5781d53ef23d229de651e56f1",
+      "report_sha256": "a6671595eab310a12d43bf59532dab56848c96b8e8e297e96434484b7c973081",
       "installed": "1:8.9p1-3ubuntu0.10",
       "db_updated_at": "2026-12-15T00:10:00Z"
     },
@@ -45,7 +45,7 @@
     "action": "still-open",
     "reason": "still present in today's scan",
     "evidence": {
-      "report_sha256": "a257360f09f9def4eddbc830f5c17cc4b101b7f4c89284cbdaab795d2db342e3",
+      "report_sha256": "6a65be6de9b50299c0e1b3adcc62c03281f1445d835867a7822bba176805b083",
       "installed": "1:1.2.13.dfsg-1",
       "db_updated_at": "2026-12-15T00:10:00Z"
     },
@@ -58,7 +58,7 @@
     "action": "still-open",
     "reason": "still present in today's scan",
     "evidence": {
-      "report_sha256": "29a3139ed8866995803af363b6962c527dcdcf7ca191e3adf9b83671bcca3aeb",
+      "report_sha256": "c1d485d9e462f5a71da95a37923cf02aa6ee1d9c15987b92aa5fac38dd79d39b",
       "installed": "1.2.4-r2",
       "db_updated_at": "2026-12-15T00:10:00Z"
     },
@@ -71,7 +71,7 @@
     "action": "opened",
     "reason": "MEDIUM finding detected; due in 90 days",
     "evidence": {
-      "report_sha256": "29a3139ed8866995803af363b6962c527dcdcf7ca191e3adf9b83671bcca3aeb",
+      "report_sha256": "c1d485d9e462f5a71da95a37923cf02aa6ee1d9c15987b92aa5fac38dd79d39b",
       "installed": "1.36.1-r15",
       "db_updated_at": "2026-12-15T00:10:00Z"
     },
@@ -106,7 +106,7 @@
     "action": "closed",
     "reason": "openssl upgraded 3.0.13-1~deb12u1 -> 3.0.15-1~deb12u1",
     "evidence": {
-      "report_sha256": "a257360f09f9def4eddbc830f5c17cc4b101b7f4c89284cbdaab795d2db342e3",
+      "report_sha256": "6a65be6de9b50299c0e1b3adcc62c03281f1445d835867a7822bba176805b083",
       "db_updated_at": "2026-12-15T00:10:00Z",
       "package": "openssl",
       "version_at_detection": "3.0.13-1~deb12u1",
@@ -122,7 +122,7 @@
     "action": "unverified",
     "reason": "UNVERIFIED: finding missing but sudo is still 1.9.9-1ubuntu2.4; likely a scanner/advisory change, needs review",
     "evidence": {
-      "report_sha256": "fdf2895e093706d8925de030d54843419e4d67c5781d53ef23d229de651e56f1",
+      "report_sha256": "a6671595eab310a12d43bf59532dab56848c96b8e8e297e96434484b7c973081",
       "db_updated_at": "2026-12-15T00:10:00Z",
       "package": "sudo",
       "version_at_detection": "1.9.9-1ubuntu2.4",

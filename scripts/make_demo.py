@@ -63,7 +63,7 @@ def report(day, artifact, kind, os_family, os_name, pkgs, vulns, digest=None, cl
 def write_day(day, inv, scans):
     d = ROOT / day
     (d / "scans").mkdir(parents=True, exist_ok=True)
-    (d / "aws_inventory.json").write_text(json.dumps(inv, indent=2) + "\n")
+    (d / "aws_inventory.json").write_text(json.dumps(inv, indent=2) + "\n", newline="\n")
     index = []
     for s in scans:
         entry = {k: s[k] for k in ("asset_id", "target", "exit_code")}
@@ -72,10 +72,10 @@ def write_day(day, inv, scans):
         entry["report"] = None
         if s.get("report"):
             name = s["asset_id"].replace("/", "_").replace(":", "_") + ".json"
-            (d / "scans" / name).write_text(json.dumps(s["report"], indent=2) + "\n")
+            (d / "scans" / name).write_text(json.dumps(s["report"], indent=2) + "\n", newline="\n")
             entry["report"] = "scans/" + name
         index.append(entry)
-    (d / "scan_index.json").write_text(json.dumps({"scans": index}, indent=2) + "\n")
+    (d / "scan_index.json").write_text(json.dumps({"scans": index}, indent=2) + "\n", newline="\n")
 
 
 # ---- package sets ---------------------------------------------------------

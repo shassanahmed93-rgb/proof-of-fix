@@ -6,7 +6,7 @@
     "action": "still-open",
     "reason": "still present in today's scan",
     "evidence": {
-      "report_sha256": "fa57092554d4591862851b7d541ab00b1d3c514d16d956a03885928cb23931b6",
+      "report_sha256": "7b7ad73a47dec212d5dfc80ea2c31cf2ac40c7f282b985b1881a93521e2edaf9",
       "installed": "6.1.112-122.189.amzn2023",
       "db_updated_at": "2026-12-16T00:10:00Z"
     },
@@ -19,7 +19,7 @@
     "action": "still-open",
     "reason": "still reported by the scanner; stays closed as an approved false positive",
     "evidence": {
-      "report_sha256": "fa57092554d4591862851b7d541ab00b1d3c514d16d956a03885928cb23931b6",
+      "report_sha256": "7b7ad73a47dec212d5dfc80ea2c31cf2ac40c7f282b985b1881a93521e2edaf9",
       "installed": "2.10.4-1.amzn2023.0.6",
       "db_updated_at": "2026-12-16T00:10:00Z"
     },
@@ -32,7 +32,7 @@
     "action": "still-open",
     "reason": "still present in today's scan",
     "evidence": {
-      "report_sha256": "3ac1032148e4121214f69610dca289f98633dbcd2f7e958dd17d91336721db11",
+      "report_sha256": "5814b8ca686bc7b3d17ebd04ad430c9f83390bd0fd000edbd02ff159fabb727e",
       "installed": "1:8.9p1-3ubuntu0.10",
       "db_updated_at": "2026-12-16T00:10:00Z"
     },
@@ -45,7 +45,7 @@
     "action": "still-open",
     "reason": "still present in today's scan",
     "evidence": {
-      "report_sha256": "82569b1e67892e56dbe29cd17a2e7d2b93d2f87998f2800ee8c843e3cede3c5d",
+      "report_sha256": "f6f0f6fe1809ae47c3a21507e3706492e2e755f9173080dfb77016e26edc9fba",
       "installed": "1:1.2.13.dfsg-1",
       "db_updated_at": "2026-12-16T00:10:00Z"
     },
@@ -58,7 +58,7 @@
     "action": "still-open",
     "reason": "still present in today's scan",
     "evidence": {
-      "report_sha256": "9e2811083e58c63993345055c1fb2dc2319d906589531cbd5a480c96f90b210a",
+      "report_sha256": "c15e2750841e7a7d6992e1425479dbf725b70bf4bac101217a3e7677315bff02",
       "installed": "3.11.2-6",
       "db_updated_at": "2026-12-16T00:10:00Z"
     },
@@ -71,7 +71,7 @@
     "action": "closed",
     "reason": "libcurl4 upgraded 7.88.1-10+deb12u5 -> 7.88.1-10+deb12u8",
     "evidence": {
-      "report_sha256": "9e2811083e58c63993345055c1fb2dc2319d906589531cbd5a480c96f90b210a",
+      "report_sha256": "c15e2750841e7a7d6992e1425479dbf725b70bf4bac101217a3e7677315bff02",
       "db_updated_at": "2026-12-16T00:10:00Z",
       "package": "libcurl4",
       "version_at_detection": "7.88.1-10+deb12u5",
@@ -109,7 +109,7 @@
     "action": "unverified",
     "reason": "UNVERIFIED: finding missing but sudo is still 1.9.9-1ubuntu2.4; likely a scanner/advisory change, needs review",
     "evidence": {
-      "report_sha256": "3ac1032148e4121214f69610dca289f98633dbcd2f7e958dd17d91336721db11",
+      "report_sha256": "5814b8ca686bc7b3d17ebd04ad430c9f83390bd0fd000edbd02ff159fabb727e",
       "db_updated_at": "2026-12-16T00:10:00Z",
       "package": "sudo",
       "version_at_detection": "1.9.9-1ubuntu2.4",
@@ -124,7 +124,7 @@
     "action": "closed",
     "reason": "openssh-server upgraded 1:8.9p1-3ubuntu0.10 -> 1:8.9p1-3ubuntu0.11",
     "evidence": {
-      "report_sha256": "00ab3b719654f63c8a775e725ef00b1a42a7f3e44a271eff25ca06350eb6e63c",
+      "report_sha256": "84ea8cc38a5aae5ad767780704b6fd964a0d98060de47aa981c5bac173f485a4",
       "db_updated_at": "2026-12-16T00:10:00Z",
       "package": "openssh-server",
       "version_at_detection": "1:8.9p1-3ubuntu0.10",
@@ -140,7 +140,7 @@
     "reason": "asset scanned successfully",
     "evidence": {
       "scan_status": "ok",
-      "report_sha256": "00ab3b719654f63c8a775e725ef00b1a42a7f3e44a271eff25ca06350eb6e63c"
+      "report_sha256": "84ea8cc38a5aae5ad767780704b6fd964a0d98060de47aa981c5bac173f485a4"
     },
     "naive_would_close": false
   },
@@ -164,7 +164,7 @@
     "reason": "asset scanned successfully",
     "evidence": {
       "scan_status": "ok",
-      "report_sha256": "9e2811083e58c63993345055c1fb2dc2319d906589531cbd5a480c96f90b210a"
+      "report_sha256": "c15e2750841e7a7d6992e1425479dbf725b70bf4bac101217a3e7677315bff02"
     },
     "naive_would_close": false
   },

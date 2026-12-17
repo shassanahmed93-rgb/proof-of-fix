@@ -38,7 +38,7 @@ def collect_aws(out_path: Path, region: str, profile: str | None = None) -> None
            "rds_instances": rds.describe_db_instances()["DBInstances"],
            "s3_buckets": [{"Name": b["Name"]} for b in s3.list_buckets()["Buckets"]],
            "load_balancers": elb.describe_load_balancers()["LoadBalancers"]}
-    Path(out_path).write_text(json.dumps(doc, indent=2, default=str) + "\n")
+    Path(out_path).write_text(json.dumps(doc, indent=2, default=str) + "\n", newline="\n")
 
 
 def scan_images(inventory_path: Path, out_dir: Path) -> None:
@@ -60,4 +60,4 @@ def scan_images(inventory_path: Path, out_dir: Path) -> None:
         index.append({"asset_id": aid, "target": s["image"], "exit_code": p.returncode,
                       "error": p.stderr.strip()[-300:] or None, "report": "scans/" + name if p.returncode == 0 else None,
                       "scanner": {"name": "trivy", "version": ver.get("Version", ""), "db_updated_at": db}})
-    (out_dir / "scan_index.json").write_text(json.dumps({"scans": index}, indent=2) + "\n")
+    (out_dir / "scan_index.json").write_text(json.dumps({"scans": index}, indent=2) + "\n", newline="\n")

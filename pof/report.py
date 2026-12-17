@@ -92,7 +92,7 @@ def build(out: Path) -> Path:
     h.append("</table>" + ("" if not problems else "<p class=bad>" + "<br>".join(map(esc, problems)) + "</p>"))
     h.append("</main></body></html>")
     p = out / "report.html"
-    p.write_text("\n".join(h), encoding="utf-8")
+    p.write_text("\n".join(h), encoding="utf-8", newline="\n")
     return p
 
 

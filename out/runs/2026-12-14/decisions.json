@@ -6,7 +6,7 @@
     "action": "opened",
     "reason": "MEDIUM finding detected; due in 90 days",
     "evidence": {
-      "report_sha256": "0102c131e1fd32e44d85ed3dcacc888674491a051f2e0466e3b9ffec97da1e65",
+      "report_sha256": "cae7edd9edf2f9b09bd4f2c66a083c2c97f9b70e415e78bc6d739186a7b58eac",
       "installed": "6.1.112-122.189.amzn2023",
       "db_updated_at": "2026-12-14T00:10:00Z"
     },
@@ -19,7 +19,7 @@
     "action": "opened",
     "reason": "HIGH finding detected; due in 30 days",
     "evidence": {
-      "report_sha256": "0102c131e1fd32e44d85ed3dcacc888674491a051f2e0466e3b9ffec97da1e65",
+      "report_sha256": "cae7edd9edf2f9b09bd4f2c66a083c2c97f9b70e415e78bc6d739186a7b58eac",
       "installed": "2.10.4-1.amzn2023.0.6",
       "db_updated_at": "2026-12-14T00:10:00Z"
     },
@@ -32,7 +32,7 @@
     "action": "opened",
     "reason": "HIGH finding detected; due in 30 days",
     "evidence": {
-      "report_sha256": "da1dcf7e3fa33d47c70e038d11a90889f7d6404d7776c789be5978e8c0cce82c",
+      "report_sha256": "c9dac38cc5ac181346d8917fd84eb762ae50657e894e2cf0884dc7ddc776d30d",
       "installed": "1:8.9p1-3ubuntu0.10",
       "db_updated_at": "2026-12-14T00:10:00Z"
     },
@@ -45,7 +45,7 @@
     "action": "opened",
     "reason": "MEDIUM finding detected; due in 90 days",
     "evidence": {
-      "report_sha256": "da1dcf7e3fa33d47c70e038d11a90889f7d6404d7776c789be5978e8c0cce82c",
+      "report_sha256": "c9dac38cc5ac181346d8917fd84eb762ae50657e894e2cf0884dc7ddc776d30d",
       "installed": "1.9.9-1ubuntu2.4",
       "db_updated_at": "2026-12-14T00:10:00Z"
     },
@@ -58,7 +58,7 @@
     "action": "opened",
     "reason": "HIGH finding detected; due in 30 days",
     "evidence": {
-      "report_sha256": "3f2e3b2068a11a37576521e31c7746c845be1a1e4dcd235e3859d35150999cca",
+      "report_sha256": "ccf81b9a219cd7cf0f38743c9bdad2a39fa429fe4bf1aecfea8d53bca76e56cf",
       "installed": "1:8.9p1-3ubuntu0.10",
       "db_updated_at": "2026-12-14T00:10:00Z"
     },
@@ -71,7 +71,7 @@
     "action": "opened",
     "reason": "HIGH finding detected; due in 30 days",
     "evidence": {
-      "report_sha256": "f0caae2c4a0015650e4f2fbb38d2cba7ab8f7ef4e31c0c97b5efd3f44829029d",
+      "report_sha256": "de962743669c59a113c8c9c652235bcb759902bc5d3b06cd6c490b9815cc2983",
       "installed": "3.0.13-1~deb12u1",
       "db_updated_at": "2026-12-14T00:10:00Z"
     },
@@ -84,7 +84,7 @@
     "action": "opened",
     "reason": "MEDIUM finding detected; due in 90 days",
     "evidence": {
-      "report_sha256": "f0caae2c4a0015650e4f2fbb38d2cba7ab8f7ef4e31c0c97b5efd3f44829029d",
+      "report_sha256": "de962743669c59a113c8c9c652235bcb759902bc5d3b06cd6c490b9815cc2983",
       "installed": "1:1.2.13.dfsg-1",
       "db_updated_at": "2026-12-14T00:10:00Z"
     },
@@ -97,7 +97,7 @@
     "action": "opened",
     "reason": "CRITICAL finding detected; due in 30 days",
     "evidence": {
-      "report_sha256": "f0b0153b4e55f2016cbb9c478042cfef2ab679c1583a954dec98d0781a2ea1e8",
+      "report_sha256": "a6997741e252e783e6bbe0f26d099bce539a97e97885dde0cce50115bfbd92c2",
       "installed": "7.88.1-10+deb12u5",
       "db_updated_at": "2026-12-14T00:10:00Z"
     },
@@ -110,7 +110,7 @@
     "action": "opened",
     "reason": "MEDIUM finding detected; due in 90 days",
     "evidence": {
-      "report_sha256": "f0b0153b4e55f2016cbb9c478042cfef2ab679c1583a954dec98d0781a2ea1e8",
+      "report_sha256": "a6997741e252e783e6bbe0f26d099bce539a97e97885dde0cce50115bfbd92c2",
       "installed": "3.11.2-6",
       "db_updated_at": "2026-12-14T00:10:00Z"
     },
@@ -123,7 +123,7 @@
     "action": "opened",
     "reason": "LOW finding detected; due in 180 days",
     "evidence": {
-      "report_sha256": "fe581e4ce52c0f5f492b0c6dc3a31831463505a2fcefd34733809bc575f629fd",
+      "report_sha256": "2303015e3f5f8cfe197ed77c2d0dc393431ed3e44e270c89c1345fb5d798f783",
       "installed": "1.2.4-r2",
       "db_updated_at": "2026-12-14T00:10:00Z"
     },

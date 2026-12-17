@@ -5,7 +5,7 @@
       "asset_id": "ecs/acme-prod/api",
       "closed_on": "2026-12-16",
       "closure_evidence": {
-        "report_sha256": "9e2811083e58c63993345055c1fb2dc2319d906589531cbd5a480c96f90b210a",
+        "report_sha256": "c15e2750841e7a7d6992e1425479dbf725b70bf4bac101217a3e7677315bff02",
         "scan_status": "ok"
       },
       "closure_reason": "asset scanned successfully",
@@ -48,7 +48,7 @@
         "db_updated_at": "2026-12-16T00:10:00Z",
         "deployed_digest": "b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3",
         "package": "libcurl4",
-        "report_sha256": "9e2811083e58c63993345055c1fb2dc2319d906589531cbd5a480c96f90b210a",
+        "report_sha256": "c15e2750841e7a7d6992e1425479dbf725b70bf4bac101217a3e7677315bff02",
         "version_at_detection": "7.88.1-10+deb12u5",
         "version_now": "7.88.1-10+deb12u8"
       },
@@ -139,7 +139,7 @@
         "db_updated_at": "2026-12-15T00:10:00Z",
         "deployed_digest": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
         "package": "openssl",
-        "report_sha256": "a257360f09f9def4eddbc830f5c17cc4b101b7f4c89284cbdaab795d2db342e3",
+        "report_sha256": "6a65be6de9b50299c0e1b3adcc62c03281f1445d835867a7822bba176805b083",
         "version_at_detection": "3.0.13-1~deb12u1",
         "version_now": "3.0.15-1~deb12u1"
       },
@@ -524,7 +524,7 @@
       "asset_id": "i-0demo00000000003",
       "closed_on": "2026-12-16",
       "closure_evidence": {
-        "report_sha256": "00ab3b719654f63c8a775e725ef00b1a42a7f3e44a271eff25ca06350eb6e63c",
+        "report_sha256": "84ea8cc38a5aae5ad767780704b6fd964a0d98060de47aa981c5bac173f485a4",
         "scan_status": "ok"
       },
       "closure_reason": "asset scanned successfully",
@@ -566,7 +566,7 @@
       "closure_evidence": {
         "db_updated_at": "2026-12-16T00:10:00Z",
         "package": "openssh-server",
-        "report_sha256": "00ab3b719654f63c8a775e725ef00b1a42a7f3e44a271eff25ca06350eb6e63c",
+        "report_sha256": "84ea8cc38a5aae5ad767780704b6fd964a0d98060de47aa981c5bac173f485a4",
         "version_at_detection": "1:8.9p1-3ubuntu0.10",
         "version_now": "1:8.9p1-3ubuntu0.11"
       },

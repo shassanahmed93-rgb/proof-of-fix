@@ -197,7 +197,7 @@ def load_state(path: Path) -> dict:
 
 def save_state(state: dict, path: Path) -> None:
     s = dict(state, items={k: asdict(v) for k, v in state["items"].items()})
-    Path(path).write_text(json.dumps(s, indent=2, sort_keys=True) + "\n")
+    Path(path).write_text(json.dumps(s, indent=2, sort_keys=True) + "\n", newline="\n")
 
 
 # --------------------------------------------------------------------------- the run
