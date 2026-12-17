@@ -1,0 +1,657 @@
+{
+  "items": {
+    "ecs/acme-prod/api|COVERAGE": {
+      "adjusted_risk": "",
+      "asset_id": "ecs/acme-prod/api",
+      "closed_on": "2026-12-16",
+      "closure_evidence": {
+        "report_sha256": "9e2811083e58c63993345055c1fb2dc2319d906589531cbd5a480c96f90b210a",
+        "scan_status": "ok"
+      },
+      "closure_reason": "asset scanned successfully",
+      "controls": "RA-5, CM-8",
+      "description": "ECS service ecs/acme-prod/api is in the inventory but has no scan that can be trusted: scanned image sha256:b3b3b3b3b3b3 but production runs sha256:b1b1b1b1b1b1.",
+      "detected_on": "2026-12-15",
+      "deviation": "",
+      "due_on": "2027-03-15",
+      "fixed_version": "",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-15",
+          "reason": "scanned image sha256:b3b3b3b3b3b3 but production runs sha256:b1b1b1b1b1b1"
+        },
+        {
+          "action": "closed",
+          "date": "2026-12-16",
+          "reason": "asset scanned successfully"
+        }
+      ],
+      "installed_version": "",
+      "key": "ecs/acme-prod/api|COVERAGE",
+      "kind": "coverage",
+      "last_seen": "",
+      "original_risk": "Moderate",
+      "package": "",
+      "poam_id": "C-0014",
+      "severity": "MEDIUM",
+      "status": "closed",
+      "title": "No usable vulnerability scan for api",
+      "verification": "closed with evidence",
+      "weakness_id": "SCAN-COVERAGE"
+    },
+    "ecs/acme-prod/api|CVE-0000-1003|libcurl4": {
+      "adjusted_risk": "",
+      "asset_id": "ecs/acme-prod/api",
+      "closed_on": "2026-12-16",
+      "closure_evidence": {
+        "db_updated_at": "2026-12-16T00:10:00Z",
+        "deployed_digest": "b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3",
+        "package": "libcurl4",
+        "report_sha256": "9e2811083e58c63993345055c1fb2dc2319d906589531cbd5a480c96f90b210a",
+        "version_at_detection": "7.88.1-10+deb12u5",
+        "version_now": "7.88.1-10+deb12u8"
+      },
+      "closure_reason": "libcurl4 upgraded 7.88.1-10+deb12u5 -> 7.88.1-10+deb12u8",
+      "controls": "RA-5, SI-2",
+      "description": "libcurl4 7.88.1-10+deb12u5 is affected by CVE-0000-1003.",
+      "detected_on": "2026-12-14",
+      "deviation": "",
+      "due_on": "2027-01-13",
+      "fixed_version": "7.88.1-10+deb12u8",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-14",
+          "reason": "CRITICAL finding detected; due in 30 days"
+        },
+        {
+          "action": "unverified",
+          "date": "2026-12-15",
+          "reason": "UNVERIFIED: scanned image sha256:b3b3b3b3b3b3 but production runs sha256:b1b1b1b1b1b1"
+        },
+        {
+          "action": "closed",
+          "date": "2026-12-16",
+          "reason": "libcurl4 upgraded 7.88.1-10+deb12u5 -> 7.88.1-10+deb12u8"
+        }
+      ],
+      "installed_version": "7.88.1-10+deb12u5",
+      "key": "ecs/acme-prod/api|CVE-0000-1003|libcurl4",
+      "kind": "vulnerability",
+      "last_seen": "2026-12-14",
+      "original_risk": "High",
+      "package": "libcurl4",
+      "poam_id": "V-0008",
+      "severity": "CRITICAL",
+      "status": "closed",
+      "title": "curl: SOCKS5 heap overflow",
+      "verification": "closed with evidence",
+      "weakness_id": "CVE-0000-1003"
+    },
+    "ecs/acme-prod/api|CVE-0000-1004|python3.11": {
+      "adjusted_risk": "",
+      "asset_id": "ecs/acme-prod/api",
+      "closed_on": "",
+      "closure_evidence": {},
+      "closure_reason": "",
+      "controls": "RA-5, SI-2",
+      "description": "python3.11 3.11.2-6 is affected by CVE-0000-1004.",
+      "detected_on": "2026-12-14",
+      "deviation": "",
+      "due_on": "2027-03-14",
+      "fixed_version": "3.11.2-6+deb12u1",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-14",
+          "reason": "MEDIUM finding detected; due in 90 days"
+        },
+        {
+          "action": "unverified",
+          "date": "2026-12-15",
+          "reason": "UNVERIFIED: scanned image sha256:b3b3b3b3b3b3 but production runs sha256:b1b1b1b1b1b1"
+        },
+        {
+          "action": "still-open",
+          "date": "2026-12-16",
+          "reason": "still present in today's scan"
+        }
+      ],
+      "installed_version": "3.11.2-6",
+      "key": "ecs/acme-prod/api|CVE-0000-1004|python3.11",
+      "kind": "vulnerability",
+      "last_seen": "2026-12-16",
+      "original_risk": "Moderate",
+      "package": "python3.11",
+      "poam_id": "V-0009",
+      "severity": "MEDIUM",
+      "status": "open",
+      "title": "python: tarfile path traversal",
+      "verification": "present in today's scan",
+      "weakness_id": "CVE-0000-1004"
+    },
+    "ecs/acme-prod/web|CVE-0000-1001|openssl": {
+      "adjusted_risk": "",
+      "asset_id": "ecs/acme-prod/web",
+      "closed_on": "2026-12-15",
+      "closure_evidence": {
+        "db_updated_at": "2026-12-15T00:10:00Z",
+        "deployed_digest": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
+        "package": "openssl",
+        "report_sha256": "a257360f09f9def4eddbc830f5c17cc4b101b7f4c89284cbdaab795d2db342e3",
+        "version_at_detection": "3.0.13-1~deb12u1",
+        "version_now": "3.0.15-1~deb12u1"
+      },
+      "closure_reason": "openssl upgraded 3.0.13-1~deb12u1 -> 3.0.15-1~deb12u1",
+      "controls": "RA-5, SI-2",
+      "description": "openssl 3.0.13-1~deb12u1 is affected by CVE-0000-1001.",
+      "detected_on": "2026-12-14",
+      "deviation": "",
+      "due_on": "2027-01-13",
+      "fixed_version": "3.0.15-1~deb12u1",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-14",
+          "reason": "HIGH finding detected; due in 30 days"
+        },
+        {
+          "action": "closed",
+          "date": "2026-12-15",
+          "reason": "openssl upgraded 3.0.13-1~deb12u1 -> 3.0.15-1~deb12u1"
+        }
+      ],
+      "installed_version": "3.0.13-1~deb12u1",
+      "key": "ecs/acme-prod/web|CVE-0000-1001|openssl",
+      "kind": "vulnerability",
+      "last_seen": "2026-12-14",
+      "original_risk": "High",
+      "package": "openssl",
+      "poam_id": "V-0006",
+      "severity": "HIGH",
+      "status": "closed",
+      "title": "openssl: crafted certificate causes excessive memory use",
+      "verification": "closed with evidence",
+      "weakness_id": "CVE-0000-1001"
+    },
+    "ecs/acme-prod/web|CVE-0000-1002|zlib1g": {
+      "adjusted_risk": "",
+      "asset_id": "ecs/acme-prod/web",
+      "closed_on": "",
+      "closure_evidence": {},
+      "closure_reason": "",
+      "controls": "RA-5, SI-2",
+      "description": "zlib1g 1:1.2.13.dfsg-1 is affected by CVE-0000-1002.",
+      "detected_on": "2026-12-14",
+      "deviation": "ignored",
+      "due_on": "2027-03-14",
+      "fixed_version": "",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-14",
+          "reason": "MEDIUM finding detected; due in 90 days"
+        },
+        {
+          "action": "deviation-ignored",
+          "date": "2026-12-14",
+          "reason": "risk adjustment (inflateGetHeader is not reachable from nginx) has no approver, so it is not applied"
+        },
+        {
+          "action": "still-open",
+          "date": "2026-12-15",
+          "reason": "still present in today's scan"
+        },
+        {
+          "action": "still-open",
+          "date": "2026-12-16",
+          "reason": "still present in today's scan"
+        }
+      ],
+      "installed_version": "1:1.2.13.dfsg-1",
+      "key": "ecs/acme-prod/web|CVE-0000-1002|zlib1g",
+      "kind": "vulnerability",
+      "last_seen": "2026-12-16",
+      "original_risk": "Moderate",
+      "package": "zlib1g",
+      "poam_id": "V-0007",
+      "severity": "MEDIUM",
+      "status": "open",
+      "title": "zlib: heap overread in inflateGetHeader",
+      "verification": "present in today's scan",
+      "weakness_id": "CVE-0000-1002"
+    },
+    "ecs/acme-prod/worker|COVERAGE": {
+      "adjusted_risk": "",
+      "asset_id": "ecs/acme-prod/worker",
+      "closed_on": "",
+      "closure_evidence": {},
+      "closure_reason": "",
+      "controls": "RA-5, CM-8",
+      "description": "ECS service ecs/acme-prod/worker is in the inventory but has no scan that can be trusted: vulnerability DB from 2026-12-12T00:10:00Z is older than 48h.",
+      "detected_on": "2026-12-16",
+      "deviation": "",
+      "due_on": "2027-03-16",
+      "fixed_version": "",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-16",
+          "reason": "vulnerability DB from 2026-12-12T00:10:00Z is older than 48h"
+        }
+      ],
+      "installed_version": "",
+      "key": "ecs/acme-prod/worker|COVERAGE",
+      "kind": "coverage",
+      "last_seen": "",
+      "original_risk": "Moderate",
+      "package": "",
+      "poam_id": "C-0015",
+      "severity": "MEDIUM",
+      "status": "open",
+      "title": "No usable vulnerability scan for worker",
+      "verification": "vulnerability DB from 2026-12-12T00:10:00Z is older than 48h",
+      "weakness_id": "SCAN-COVERAGE"
+    },
+    "ecs/acme-prod/worker|CVE-0000-1005|musl": {
+      "adjusted_risk": "",
+      "asset_id": "ecs/acme-prod/worker",
+      "closed_on": "",
+      "closure_evidence": {},
+      "closure_reason": "",
+      "controls": "RA-5, SI-2",
+      "description": "musl 1.2.4-r2 is affected by CVE-0000-1005.",
+      "detected_on": "2026-12-14",
+      "deviation": "",
+      "due_on": "2027-06-12",
+      "fixed_version": "1.2.4-r3",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-14",
+          "reason": "LOW finding detected; due in 180 days"
+        },
+        {
+          "action": "still-open",
+          "date": "2026-12-15",
+          "reason": "still present in today's scan"
+        },
+        {
+          "action": "unverified",
+          "date": "2026-12-16",
+          "reason": "UNVERIFIED: vulnerability DB from 2026-12-12T00:10:00Z is older than 48h"
+        }
+      ],
+      "installed_version": "1.2.4-r2",
+      "key": "ecs/acme-prod/worker|CVE-0000-1005|musl",
+      "kind": "vulnerability",
+      "last_seen": "2026-12-15",
+      "original_risk": "Low",
+      "package": "musl",
+      "poam_id": "V-0010",
+      "severity": "LOW",
+      "status": "open",
+      "title": "musl: iconv out-of-bounds write",
+      "verification": "UNVERIFIED: vulnerability DB from 2026-12-12T00:10:00Z is older than 48h",
+      "weakness_id": "CVE-0000-1005"
+    },
+    "ecs/acme-prod/worker|CVE-0000-1010|busybox": {
+      "adjusted_risk": "",
+      "asset_id": "ecs/acme-prod/worker",
+      "closed_on": "",
+      "closure_evidence": {},
+      "closure_reason": "",
+      "controls": "RA-5, SI-2",
+      "description": "busybox 1.36.1-r15 is affected by CVE-0000-1010.",
+      "detected_on": "2026-12-15",
+      "deviation": "",
+      "due_on": "2027-03-15",
+      "fixed_version": "1.36.1-r16",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-15",
+          "reason": "MEDIUM finding detected; due in 90 days"
+        },
+        {
+          "action": "unverified",
+          "date": "2026-12-16",
+          "reason": "UNVERIFIED: vulnerability DB from 2026-12-12T00:10:00Z is older than 48h"
+        }
+      ],
+      "installed_version": "1.36.1-r15",
+      "key": "ecs/acme-prod/worker|CVE-0000-1010|busybox",
+      "kind": "vulnerability",
+      "last_seen": "2026-12-15",
+      "original_risk": "Moderate",
+      "package": "busybox",
+      "poam_id": "V-0011",
+      "severity": "MEDIUM",
+      "status": "open",
+      "title": "busybox: awk heap overflow",
+      "verification": "UNVERIFIED: vulnerability DB from 2026-12-12T00:10:00Z is older than 48h",
+      "weakness_id": "CVE-0000-1010"
+    },
+    "i-0demo00000000001|CVE-0000-1008|kernel": {
+      "adjusted_risk": "",
+      "asset_id": "i-0demo00000000001",
+      "closed_on": "",
+      "closure_evidence": {},
+      "closure_reason": "",
+      "controls": "RA-5, SI-2",
+      "description": "kernel 6.1.112-122.189.amzn2023 is affected by CVE-0000-1008.",
+      "detected_on": "2026-12-14",
+      "deviation": "applied",
+      "due_on": "2027-03-14",
+      "fixed_version": "6.1.115-126.197.amzn2023",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-14",
+          "reason": "MEDIUM finding detected; due in 90 days"
+        },
+        {
+          "action": "deviation-applied",
+          "date": "2026-12-14",
+          "reason": "operational requirement (kernel update needs a maintenance window for the bastion), approved by Dana Whitfield (ISSO) on 2026-12-14"
+        },
+        {
+          "action": "still-open",
+          "date": "2026-12-15",
+          "reason": "still present in today's scan"
+        },
+        {
+          "action": "still-open",
+          "date": "2026-12-16",
+          "reason": "still present in today's scan"
+        }
+      ],
+      "installed_version": "6.1.112-122.189.amzn2023",
+      "key": "i-0demo00000000001|CVE-0000-1008|kernel",
+      "kind": "vulnerability",
+      "last_seen": "2026-12-16",
+      "original_risk": "Moderate",
+      "package": "kernel",
+      "poam_id": "V-0001",
+      "severity": "MEDIUM",
+      "status": "open",
+      "title": "kernel: use-after-free in netfilter",
+      "verification": "present in today's scan",
+      "weakness_id": "CVE-0000-1008"
+    },
+    "i-0demo00000000001|CVE-0000-1009|libxml2": {
+      "adjusted_risk": "",
+      "asset_id": "i-0demo00000000001",
+      "closed_on": "",
+      "closure_evidence": {
+        "approved_on": "2026-12-14",
+        "approver": "Dana Whitfield (ISSO)"
+      },
+      "closure_reason": "",
+      "controls": "RA-5, SI-2",
+      "description": "libxml2 2.10.4-1.amzn2023.0.6 is affected by CVE-0000-1009.",
+      "detected_on": "2026-12-14",
+      "deviation": "expired",
+      "due_on": "2027-01-13",
+      "fixed_version": "2.10.4-1.amzn2023.0.7",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-14",
+          "reason": "HIGH finding detected; due in 30 days"
+        },
+        {
+          "action": "deviation-applied",
+          "date": "2026-12-14",
+          "reason": "false positive (xmllint binary is not installed; libxml2 is only a library dependency), approved by Dana Whitfield (ISSO) on 2026-12-14"
+        },
+        {
+          "action": "still-open",
+          "date": "2026-12-15",
+          "reason": "still reported by the scanner; stays closed as an approved false positive"
+        },
+        {
+          "action": "still-open",
+          "date": "2026-12-16",
+          "reason": "still reported by the scanner; stays closed as an approved false positive"
+        },
+        {
+          "action": "deviation-expired",
+          "date": "2026-12-16",
+          "reason": "false positive (xmllint binary is not installed; libxml2 is only a library dependency) expired on 2026-12-15; item is back to its original treatment"
+        }
+      ],
+      "installed_version": "2.10.4-1.amzn2023.0.6",
+      "key": "i-0demo00000000001|CVE-0000-1009|libxml2",
+      "kind": "vulnerability",
+      "last_seen": "2026-12-16",
+      "original_risk": "High",
+      "package": "libxml2",
+      "poam_id": "V-0002",
+      "severity": "HIGH",
+      "status": "open",
+      "title": "libxml2: XXE in xmllint",
+      "verification": "reopened: false-positive approval expired",
+      "weakness_id": "CVE-0000-1009"
+    },
+    "i-0demo00000000002|CVE-0000-1006|openssh-server": {
+      "adjusted_risk": "",
+      "asset_id": "i-0demo00000000002",
+      "closed_on": "",
+      "closure_evidence": {},
+      "closure_reason": "",
+      "controls": "RA-5, SI-2",
+      "description": "openssh-server 1:8.9p1-3ubuntu0.10 is affected by CVE-0000-1006.",
+      "detected_on": "2026-12-14",
+      "deviation": "",
+      "due_on": "2027-01-13",
+      "fixed_version": "1:8.9p1-3ubuntu0.11",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-14",
+          "reason": "HIGH finding detected; due in 30 days"
+        },
+        {
+          "action": "still-open",
+          "date": "2026-12-15",
+          "reason": "still present in today's scan"
+        },
+        {
+          "action": "still-open",
+          "date": "2026-12-16",
+          "reason": "still present in today's scan"
+        }
+      ],
+      "installed_version": "1:8.9p1-3ubuntu0.10",
+      "key": "i-0demo00000000002|CVE-0000-1006|openssh-server",
+      "kind": "vulnerability",
+      "last_seen": "2026-12-16",
+      "original_risk": "High",
+      "package": "openssh-server",
+      "poam_id": "V-0003",
+      "severity": "HIGH",
+      "status": "open",
+      "title": "openssh: race condition in signal handler",
+      "verification": "present in today's scan",
+      "weakness_id": "CVE-0000-1006"
+    },
+    "i-0demo00000000002|CVE-0000-1007|sudo": {
+      "adjusted_risk": "",
+      "asset_id": "i-0demo00000000002",
+      "closed_on": "",
+      "closure_evidence": {},
+      "closure_reason": "",
+      "controls": "RA-5, SI-2",
+      "description": "sudo 1.9.9-1ubuntu2.4 is affected by CVE-0000-1007.",
+      "detected_on": "2026-12-14",
+      "deviation": "",
+      "due_on": "2027-03-14",
+      "fixed_version": "1.9.9-1ubuntu2.5",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-14",
+          "reason": "MEDIUM finding detected; due in 90 days"
+        },
+        {
+          "action": "unverified",
+          "date": "2026-12-15",
+          "reason": "UNVERIFIED: finding missing but sudo is still 1.9.9-1ubuntu2.4; likely a scanner/advisory change, needs review"
+        },
+        {
+          "action": "unverified",
+          "date": "2026-12-16",
+          "reason": "UNVERIFIED: finding missing but sudo is still 1.9.9-1ubuntu2.4; likely a scanner/advisory change, needs review"
+        }
+      ],
+      "installed_version": "1.9.9-1ubuntu2.4",
+      "key": "i-0demo00000000002|CVE-0000-1007|sudo",
+      "kind": "vulnerability",
+      "last_seen": "2026-12-14",
+      "original_risk": "Moderate",
+      "package": "sudo",
+      "poam_id": "V-0004",
+      "severity": "MEDIUM",
+      "status": "open",
+      "title": "sudo: host option bypass",
+      "verification": "UNVERIFIED: finding missing but sudo is still 1.9.9-1ubuntu2.4; likely a scanner/advisory change, needs review",
+      "weakness_id": "CVE-0000-1007"
+    },
+    "i-0demo00000000003|COVERAGE": {
+      "adjusted_risk": "",
+      "asset_id": "i-0demo00000000003",
+      "closed_on": "2026-12-16",
+      "closure_evidence": {
+        "report_sha256": "00ab3b719654f63c8a775e725ef00b1a42a7f3e44a271eff25ca06350eb6e63c",
+        "scan_status": "ok"
+      },
+      "closure_reason": "asset scanned successfully",
+      "controls": "RA-5, CM-8",
+      "description": "EC2 instance i-0demo00000000003 is in the inventory but has no scan that can be trusted: scan failed (exit 1): SSM command timed out after 600s; no report written.",
+      "detected_on": "2026-12-15",
+      "deviation": "",
+      "due_on": "2027-03-15",
+      "fixed_version": "",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-15",
+          "reason": "scan failed (exit 1): SSM command timed out after 600s; no report written"
+        },
+        {
+          "action": "closed",
+          "date": "2026-12-16",
+          "reason": "asset scanned successfully"
+        }
+      ],
+      "installed_version": "",
+      "key": "i-0demo00000000003|COVERAGE",
+      "kind": "coverage",
+      "last_seen": "",
+      "original_risk": "Moderate",
+      "package": "",
+      "poam_id": "C-0012",
+      "severity": "MEDIUM",
+      "status": "closed",
+      "title": "No usable vulnerability scan for app-host-02",
+      "verification": "closed with evidence",
+      "weakness_id": "SCAN-COVERAGE"
+    },
+    "i-0demo00000000003|CVE-0000-1006|openssh-server": {
+      "adjusted_risk": "",
+      "asset_id": "i-0demo00000000003",
+      "closed_on": "2026-12-16",
+      "closure_evidence": {
+        "db_updated_at": "2026-12-16T00:10:00Z",
+        "package": "openssh-server",
+        "report_sha256": "00ab3b719654f63c8a775e725ef00b1a42a7f3e44a271eff25ca06350eb6e63c",
+        "version_at_detection": "1:8.9p1-3ubuntu0.10",
+        "version_now": "1:8.9p1-3ubuntu0.11"
+      },
+      "closure_reason": "openssh-server upgraded 1:8.9p1-3ubuntu0.10 -> 1:8.9p1-3ubuntu0.11",
+      "controls": "RA-5, SI-2",
+      "description": "openssh-server 1:8.9p1-3ubuntu0.10 is affected by CVE-0000-1006.",
+      "detected_on": "2026-12-14",
+      "deviation": "",
+      "due_on": "2027-01-13",
+      "fixed_version": "1:8.9p1-3ubuntu0.11",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-14",
+          "reason": "HIGH finding detected; due in 30 days"
+        },
+        {
+          "action": "unverified",
+          "date": "2026-12-15",
+          "reason": "UNVERIFIED: scan failed (exit 1): SSM command timed out after 600s; no report written"
+        },
+        {
+          "action": "closed",
+          "date": "2026-12-16",
+          "reason": "openssh-server upgraded 1:8.9p1-3ubuntu0.10 -> 1:8.9p1-3ubuntu0.11"
+        }
+      ],
+      "installed_version": "1:8.9p1-3ubuntu0.10",
+      "key": "i-0demo00000000003|CVE-0000-1006|openssh-server",
+      "kind": "vulnerability",
+      "last_seen": "2026-12-14",
+      "original_risk": "High",
+      "package": "openssh-server",
+      "poam_id": "V-0005",
+      "severity": "HIGH",
+      "status": "closed",
+      "title": "openssh: race condition in signal handler",
+      "verification": "closed with evidence",
+      "weakness_id": "CVE-0000-1006"
+    },
+    "i-0demo00000000004|COVERAGE": {
+      "adjusted_risk": "",
+      "asset_id": "i-0demo00000000004",
+      "closed_on": "2026-12-16",
+      "closure_evidence": {
+        "report_sha256": "",
+        "scan_status": "not-scannable"
+      },
+      "closure_reason": "asset terminated",
+      "controls": "RA-5, CM-8",
+      "description": "EC2 instance i-0demo00000000004 is in the inventory but has no scan that can be trusted: no scan was attempted for this asset.",
+      "detected_on": "2026-12-15",
+      "deviation": "",
+      "due_on": "2027-03-15",
+      "fixed_version": "",
+      "history": [
+        {
+          "action": "opened",
+          "date": "2026-12-15",
+          "reason": "no scan was attempted for this asset"
+        },
+        {
+          "action": "closed",
+          "date": "2026-12-16",
+          "reason": "asset terminated"
+        }
+      ],
+      "installed_version": "",
+      "key": "i-0demo00000000004|COVERAGE",
+      "kind": "coverage",
+      "last_seen": "",
+      "original_risk": "Moderate",
+      "package": "",
+      "poam_id": "C-0013",
+      "severity": "MEDIUM",
+      "status": "closed",
+      "title": "No usable vulnerability scan for batch-01",
+      "verification": "closed with evidence",
+      "weakness_id": "SCAN-COVERAGE"
+    }
+  },
+  "next_id": 16,
+  "runs": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+  ]
+}

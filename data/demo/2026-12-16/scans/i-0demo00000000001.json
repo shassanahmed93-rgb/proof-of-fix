@@ -1,0 +1,53 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-12-16T06:20:00Z",
+  "ArtifactName": "i-0demo00000000001",
+  "ArtifactType": "vm",
+  "Metadata": {
+    "OS": {
+      "Family": "amazon",
+      "Name": "2023"
+    }
+  },
+  "Results": [
+    {
+      "Target": "i-0demo00000000001 (amazon 2023)",
+      "Class": "os-pkgs",
+      "Type": "amazon",
+      "Packages": [
+        {
+          "Name": "kernel",
+          "Version": "6.1.112-122.189.amzn2023"
+        },
+        {
+          "Name": "libxml2",
+          "Version": "2.10.4-1.amzn2023.0.6"
+        },
+        {
+          "Name": "openssh",
+          "Version": "8.7p1-8.amzn2023.0.11"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-0000-1008",
+          "PkgName": "kernel",
+          "InstalledVersion": "6.1.112-122.189.amzn2023",
+          "FixedVersion": "6.1.115-126.197.amzn2023",
+          "Severity": "MEDIUM",
+          "Title": "kernel: use-after-free in netfilter",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-1008"
+        },
+        {
+          "VulnerabilityID": "CVE-0000-1009",
+          "PkgName": "libxml2",
+          "InstalledVersion": "2.10.4-1.amzn2023.0.6",
+          "FixedVersion": "2.10.4-1.amzn2023.0.7",
+          "Severity": "HIGH",
+          "Title": "libxml2: XXE in xmllint",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-1009"
+        }
+      ]
+    }
+  ]
+}

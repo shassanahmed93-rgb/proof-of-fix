@@ -1,0 +1,56 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-12-15T06:20:00Z",
+  "ArtifactName": "123456789012.dkr.ecr.us-east-1.amazonaws.com/acme-worker@sha256:c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1",
+  "ArtifactType": "container_image",
+  "Metadata": {
+    "OS": {
+      "Family": "alpine",
+      "Name": "3.19.1"
+    },
+    "RepoDigests": [
+      "123456789012.dkr.ecr.us-east-1.amazonaws.com/acme-worker@sha256:c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1"
+    ]
+  },
+  "Results": [
+    {
+      "Target": "123456789012.dkr.ecr.us-east-1.amazonaws.com/acme-worker@sha256:c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1 (alpine 3.19.1)",
+      "Class": "os-pkgs",
+      "Type": "alpine",
+      "Packages": [
+        {
+          "Name": "busybox",
+          "Version": "1.36.1-r15"
+        },
+        {
+          "Name": "ca-certificates",
+          "Version": "20240226-r0"
+        },
+        {
+          "Name": "musl",
+          "Version": "1.2.4-r2"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-0000-1005",
+          "PkgName": "musl",
+          "InstalledVersion": "1.2.4-r2",
+          "FixedVersion": "1.2.4-r3",
+          "Severity": "LOW",
+          "Title": "musl: iconv out-of-bounds write",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-1005"
+        },
+        {
+          "VulnerabilityID": "CVE-0000-1010",
+          "PkgName": "busybox",
+          "InstalledVersion": "1.36.1-r15",
+          "FixedVersion": "1.36.1-r16",
+          "Severity": "MEDIUM",
+          "Title": "busybox: awk heap overflow",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-1010"
+        }
+      ]
+    }
+  ]
+}

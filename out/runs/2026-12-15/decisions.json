@@ -1,0 +1,177 @@
+[
+  {
+    "poam_id": "V-0001",
+    "asset_id": "i-0demo00000000001",
+    "weakness_id": "CVE-0000-1008",
+    "action": "still-open",
+    "reason": "still present in today's scan",
+    "evidence": {
+      "report_sha256": "ff53d86c4340d3d88c98609798c7d12f293b12029f296df61d8a3289fdde2fb7",
+      "installed": "6.1.112-122.189.amzn2023",
+      "db_updated_at": "2026-12-15T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0002",
+    "asset_id": "i-0demo00000000001",
+    "weakness_id": "CVE-0000-1009",
+    "action": "still-open",
+    "reason": "still reported by the scanner; stays closed as an approved false positive",
+    "evidence": {
+      "report_sha256": "ff53d86c4340d3d88c98609798c7d12f293b12029f296df61d8a3289fdde2fb7",
+      "installed": "2.10.4-1.amzn2023.0.6",
+      "db_updated_at": "2026-12-15T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0003",
+    "asset_id": "i-0demo00000000002",
+    "weakness_id": "CVE-0000-1006",
+    "action": "still-open",
+    "reason": "still present in today's scan",
+    "evidence": {
+      "report_sha256": "fdf2895e093706d8925de030d54843419e4d67c5781d53ef23d229de651e56f1",
+      "installed": "1:8.9p1-3ubuntu0.10",
+      "db_updated_at": "2026-12-15T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0007",
+    "asset_id": "ecs/acme-prod/web",
+    "weakness_id": "CVE-0000-1002",
+    "action": "still-open",
+    "reason": "still present in today's scan",
+    "evidence": {
+      "report_sha256": "a257360f09f9def4eddbc830f5c17cc4b101b7f4c89284cbdaab795d2db342e3",
+      "installed": "1:1.2.13.dfsg-1",
+      "db_updated_at": "2026-12-15T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0010",
+    "asset_id": "ecs/acme-prod/worker",
+    "weakness_id": "CVE-0000-1005",
+    "action": "still-open",
+    "reason": "still present in today's scan",
+    "evidence": {
+      "report_sha256": "29a3139ed8866995803af363b6962c527dcdcf7ca191e3adf9b83671bcca3aeb",
+      "installed": "1.2.4-r2",
+      "db_updated_at": "2026-12-15T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0011",
+    "asset_id": "ecs/acme-prod/worker",
+    "weakness_id": "CVE-0000-1010",
+    "action": "opened",
+    "reason": "MEDIUM finding detected; due in 90 days",
+    "evidence": {
+      "report_sha256": "29a3139ed8866995803af363b6962c527dcdcf7ca191e3adf9b83671bcca3aeb",
+      "installed": "1.36.1-r15",
+      "db_updated_at": "2026-12-15T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0008",
+    "asset_id": "ecs/acme-prod/api",
+    "weakness_id": "CVE-0000-1003",
+    "action": "unverified",
+    "reason": "UNVERIFIED: scanned image sha256:b3b3b3b3b3b3 but production runs sha256:b1b1b1b1b1b1",
+    "evidence": {
+      "scan_status": "wrong-artifact"
+    },
+    "naive_would_close": true
+  },
+  {
+    "poam_id": "V-0009",
+    "asset_id": "ecs/acme-prod/api",
+    "weakness_id": "CVE-0000-1004",
+    "action": "unverified",
+    "reason": "UNVERIFIED: scanned image sha256:b3b3b3b3b3b3 but production runs sha256:b1b1b1b1b1b1",
+    "evidence": {
+      "scan_status": "wrong-artifact"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0006",
+    "asset_id": "ecs/acme-prod/web",
+    "weakness_id": "CVE-0000-1001",
+    "action": "closed",
+    "reason": "openssl upgraded 3.0.13-1~deb12u1 -> 3.0.15-1~deb12u1",
+    "evidence": {
+      "report_sha256": "a257360f09f9def4eddbc830f5c17cc4b101b7f4c89284cbdaab795d2db342e3",
+      "db_updated_at": "2026-12-15T00:10:00Z",
+      "package": "openssl",
+      "version_at_detection": "3.0.13-1~deb12u1",
+      "version_now": "3.0.15-1~deb12u1",
+      "deployed_digest": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2"
+    },
+    "naive_would_close": true
+  },
+  {
+    "poam_id": "V-0004",
+    "asset_id": "i-0demo00000000002",
+    "weakness_id": "CVE-0000-1007",
+    "action": "unverified",
+    "reason": "UNVERIFIED: finding missing but sudo is still 1.9.9-1ubuntu2.4; likely a scanner/advisory change, needs review",
+    "evidence": {
+      "report_sha256": "fdf2895e093706d8925de030d54843419e4d67c5781d53ef23d229de651e56f1",
+      "db_updated_at": "2026-12-15T00:10:00Z",
+      "package": "sudo",
+      "version_at_detection": "1.9.9-1ubuntu2.4",
+      "version_now": "1.9.9-1ubuntu2.4"
+    },
+    "naive_would_close": true
+  },
+  {
+    "poam_id": "V-0005",
+    "asset_id": "i-0demo00000000003",
+    "weakness_id": "CVE-0000-1006",
+    "action": "unverified",
+    "reason": "UNVERIFIED: scan failed (exit 1): SSM command timed out after 600s; no report written",
+    "evidence": {
+      "scan_status": "failed"
+    },
+    "naive_would_close": true
+  },
+  {
+    "poam_id": "C-0012",
+    "asset_id": "i-0demo00000000003",
+    "weakness_id": "SCAN-COVERAGE",
+    "action": "opened",
+    "reason": "scan failed (exit 1): SSM command timed out after 600s; no report written",
+    "evidence": {
+      "scan_status": "failed"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "C-0013",
+    "asset_id": "i-0demo00000000004",
+    "weakness_id": "SCAN-COVERAGE",
+    "action": "opened",
+    "reason": "no scan was attempted for this asset",
+    "evidence": {
+      "scan_status": "missing"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "C-0014",
+    "asset_id": "ecs/acme-prod/api",
+    "weakness_id": "SCAN-COVERAGE",
+    "action": "opened",
+    "reason": "scanned image sha256:b3b3b3b3b3b3 but production runs sha256:b1b1b1b1b1b1",
+    "evidence": {
+      "scan_status": "wrong-artifact"
+    },
+    "naive_would_close": false
+  }
+]

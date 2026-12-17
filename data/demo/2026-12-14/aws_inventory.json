@@ -1,0 +1,218 @@
+{
+  "collected_at": "2026-12-14T06:00:00Z",
+  "account": "123456789012",
+  "region": "us-east-1",
+  "source": "demo snapshot",
+  "ec2_instances": [
+    {
+      "InstanceId": "i-0demo00000000001",
+      "PrivateIpAddress": "10.0.1.10",
+      "PrivateDnsName": "ip-10-0-1-10.ec2.internal",
+      "ImageId": "ami-0demo0001",
+      "PlatformDetails": "Linux/UNIX",
+      "State": {
+        "Name": "running"
+      },
+      "Placement": {
+        "AvailabilityZone": "us-east-1a"
+      },
+      "VpcId": "vpc-0demo0001",
+      "SubnetId": "subnet-0demoapp1",
+      "Tags": [
+        {
+          "Key": "Name",
+          "Value": "bastion-01"
+        },
+        {
+          "Key": "OS",
+          "Value": "Amazon Linux 2023"
+        },
+        {
+          "Key": "Function",
+          "Value": "SSH bastion"
+        },
+        {
+          "Key": "Owner",
+          "Value": "Sam Okafor"
+        },
+        {
+          "Key": "Baseline",
+          "Value": "CIS Level 1 Amazon Linux 2023"
+        }
+      ],
+      "PublicIpAddress": "203.0.113.10"
+    },
+    {
+      "InstanceId": "i-0demo00000000002",
+      "PrivateIpAddress": "10.0.2.21",
+      "PrivateDnsName": "ip-10-0-2-21.ec2.internal",
+      "ImageId": "ami-0demo0002",
+      "PlatformDetails": "Linux/UNIX",
+      "State": {
+        "Name": "running"
+      },
+      "Placement": {
+        "AvailabilityZone": "us-east-1a"
+      },
+      "VpcId": "vpc-0demo0001",
+      "SubnetId": "subnet-0demoapp1",
+      "Tags": [
+        {
+          "Key": "Name",
+          "Value": "app-host-01"
+        },
+        {
+          "Key": "OS",
+          "Value": "Ubuntu 22.04"
+        },
+        {
+          "Key": "Function",
+          "Value": "Legacy app host"
+        },
+        {
+          "Key": "Owner",
+          "Value": "Sam Okafor"
+        },
+        {
+          "Key": "Baseline",
+          "Value": "CIS Level 1 Ubuntu 22.04"
+        }
+      ]
+    },
+    {
+      "InstanceId": "i-0demo00000000003",
+      "PrivateIpAddress": "10.0.2.22",
+      "PrivateDnsName": "ip-10-0-2-22.ec2.internal",
+      "ImageId": "ami-0demo0003",
+      "PlatformDetails": "Linux/UNIX",
+      "State": {
+        "Name": "running"
+      },
+      "Placement": {
+        "AvailabilityZone": "us-east-1a"
+      },
+      "VpcId": "vpc-0demo0001",
+      "SubnetId": "subnet-0demoapp1",
+      "Tags": [
+        {
+          "Key": "Name",
+          "Value": "app-host-02"
+        },
+        {
+          "Key": "OS",
+          "Value": "Ubuntu 22.04"
+        },
+        {
+          "Key": "Function",
+          "Value": "Legacy app host"
+        },
+        {
+          "Key": "Owner",
+          "Value": "Sam Okafor"
+        },
+        {
+          "Key": "Baseline",
+          "Value": "CIS Level 1 Ubuntu 22.04"
+        }
+      ]
+    }
+  ],
+  "ecs_services": [
+    {
+      "serviceName": "web",
+      "clusterArn": "arn:aws:ecs:us-east-1:123456789012:cluster/acme-prod",
+      "serviceArn": "arn:aws:ecs:us-east-1:123456789012:service/acme-prod/web",
+      "image": "123456789012.dkr.ecr.us-east-1.amazonaws.com/acme-web@sha256:a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+      "launchType": "FARGATE",
+      "tags": [
+        {
+          "key": "Function",
+          "value": "Public website"
+        },
+        {
+          "key": "Owner",
+          "value": "Lena Fischer"
+        }
+      ]
+    },
+    {
+      "serviceName": "api",
+      "clusterArn": "arn:aws:ecs:us-east-1:123456789012:cluster/acme-prod",
+      "serviceArn": "arn:aws:ecs:us-east-1:123456789012:service/acme-prod/api",
+      "image": "123456789012.dkr.ecr.us-east-1.amazonaws.com/acme-api@sha256:b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1",
+      "launchType": "FARGATE",
+      "tags": [
+        {
+          "key": "Function",
+          "value": "Customer API"
+        },
+        {
+          "key": "Owner",
+          "value": "Lena Fischer"
+        }
+      ]
+    },
+    {
+      "serviceName": "worker",
+      "clusterArn": "arn:aws:ecs:us-east-1:123456789012:cluster/acme-prod",
+      "serviceArn": "arn:aws:ecs:us-east-1:123456789012:service/acme-prod/worker",
+      "image": "123456789012.dkr.ecr.us-east-1.amazonaws.com/acme-worker@sha256:c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1",
+      "launchType": "FARGATE",
+      "tags": [
+        {
+          "key": "Function",
+          "value": "Background jobs"
+        },
+        {
+          "key": "Owner",
+          "value": "Lena Fischer"
+        }
+      ]
+    }
+  ],
+  "rds_instances": [
+    {
+      "DBInstanceIdentifier": "acme-prod-db",
+      "Engine": "postgres",
+      "EngineVersion": "16.4",
+      "Endpoint": {
+        "Address": "acme-prod-db.cdemo.us-east-1.rds.amazonaws.com"
+      },
+      "PubliclyAccessible": false,
+      "DBInstanceArn": "arn:aws:rds:us-east-1:123456789012:db:acme-prod-db",
+      "TagList": [
+        {
+          "Key": "Function",
+          "Value": "Primary database"
+        },
+        {
+          "Key": "Owner",
+          "Value": "Priya Nair"
+        }
+      ]
+    }
+  ],
+  "s3_buckets": [
+    {
+      "Name": "acme-prod-uploads",
+      "Tags": [
+        {
+          "Key": "Function",
+          "Value": "Customer uploads"
+        },
+        {
+          "Key": "Owner",
+          "Value": "Priya Nair"
+        }
+      ]
+    }
+  ],
+  "load_balancers": [
+    {
+      "LoadBalancerName": "acme-prod-alb",
+      "DNSName": "acme-prod-alb-0demo.us-east-1.elb.amazonaws.com",
+      "Scheme": "internet-facing",
+      "LoadBalancerArn": "arn:aws:elasticloadbalancing:us-east-1:123456789012:loadbalancer/app/acme-prod-alb/0demo"
+    }
+  ]
+}

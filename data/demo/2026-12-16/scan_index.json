@@ -1,0 +1,76 @@
+{
+  "scans": [
+    {
+      "asset_id": "i-0demo00000000001",
+      "target": "i-0demo00000000001",
+      "exit_code": 0,
+      "scanner": {
+        "name": "trivy",
+        "version": "0.58.1",
+        "db_updated_at": "2026-12-16T00:10:00Z"
+      },
+      "error": null,
+      "report": "scans/i-0demo00000000001.json"
+    },
+    {
+      "asset_id": "i-0demo00000000002",
+      "target": "i-0demo00000000002",
+      "exit_code": 0,
+      "scanner": {
+        "name": "trivy",
+        "version": "0.58.1",
+        "db_updated_at": "2026-12-16T00:10:00Z"
+      },
+      "error": null,
+      "report": "scans/i-0demo00000000002.json"
+    },
+    {
+      "asset_id": "i-0demo00000000003",
+      "target": "i-0demo00000000003",
+      "exit_code": 0,
+      "scanner": {
+        "name": "trivy",
+        "version": "0.58.1",
+        "db_updated_at": "2026-12-16T00:10:00Z"
+      },
+      "error": null,
+      "report": "scans/i-0demo00000000003.json"
+    },
+    {
+      "asset_id": "ecs/acme-prod/web",
+      "target": "123456789012.dkr.ecr.us-east-1.amazonaws.com/acme-web@sha256:a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
+      "exit_code": 0,
+      "scanner": {
+        "name": "trivy",
+        "version": "0.58.1",
+        "db_updated_at": "2026-12-16T00:10:00Z"
+      },
+      "error": null,
+      "report": "scans/ecs_acme-prod_web.json"
+    },
+    {
+      "asset_id": "ecs/acme-prod/api",
+      "target": "123456789012.dkr.ecr.us-east-1.amazonaws.com/acme-api@sha256:b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3",
+      "exit_code": 0,
+      "scanner": {
+        "name": "trivy",
+        "version": "0.58.1",
+        "db_updated_at": "2026-12-16T00:10:00Z"
+      },
+      "error": null,
+      "report": "scans/ecs_acme-prod_api.json"
+    },
+    {
+      "asset_id": "ecs/acme-prod/worker",
+      "target": "123456789012.dkr.ecr.us-east-1.amazonaws.com/acme-worker@sha256:c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1",
+      "exit_code": 0,
+      "scanner": {
+        "name": "trivy",
+        "version": "0.58.1",
+        "db_updated_at": "2026-12-12T00:10:00Z"
+      },
+      "error": null,
+      "report": "scans/ecs_acme-prod_worker.json"
+    }
+  ]
+}

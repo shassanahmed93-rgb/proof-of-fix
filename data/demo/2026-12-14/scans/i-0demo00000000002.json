@@ -1,0 +1,57 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-12-14T06:20:00Z",
+  "ArtifactName": "i-0demo00000000002",
+  "ArtifactType": "vm",
+  "Metadata": {
+    "OS": {
+      "Family": "ubuntu",
+      "Name": "22.04"
+    }
+  },
+  "Results": [
+    {
+      "Target": "i-0demo00000000002 (ubuntu 22.04)",
+      "Class": "os-pkgs",
+      "Type": "ubuntu",
+      "Packages": [
+        {
+          "Name": "bash",
+          "Version": "5.1-6ubuntu1.1"
+        },
+        {
+          "Name": "libc6",
+          "Version": "2.35-0ubuntu3.8"
+        },
+        {
+          "Name": "openssh-server",
+          "Version": "1:8.9p1-3ubuntu0.10"
+        },
+        {
+          "Name": "sudo",
+          "Version": "1.9.9-1ubuntu2.4"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-0000-1006",
+          "PkgName": "openssh-server",
+          "InstalledVersion": "1:8.9p1-3ubuntu0.10",
+          "FixedVersion": "1:8.9p1-3ubuntu0.11",
+          "Severity": "HIGH",
+          "Title": "openssh: race condition in signal handler",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-1006"
+        },
+        {
+          "VulnerabilityID": "CVE-0000-1007",
+          "PkgName": "sudo",
+          "InstalledVersion": "1.9.9-1ubuntu2.4",
+          "FixedVersion": "1.9.9-1ubuntu2.5",
+          "Severity": "MEDIUM",
+          "Title": "sudo: host option bypass",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-1007"
+        }
+      ]
+    }
+  ]
+}

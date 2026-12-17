@@ -1,0 +1,191 @@
+[
+  {
+    "poam_id": "V-0001",
+    "asset_id": "i-0demo00000000001",
+    "weakness_id": "CVE-0000-1008",
+    "action": "still-open",
+    "reason": "still present in today's scan",
+    "evidence": {
+      "report_sha256": "fa57092554d4591862851b7d541ab00b1d3c514d16d956a03885928cb23931b6",
+      "installed": "6.1.112-122.189.amzn2023",
+      "db_updated_at": "2026-12-16T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0002",
+    "asset_id": "i-0demo00000000001",
+    "weakness_id": "CVE-0000-1009",
+    "action": "still-open",
+    "reason": "still reported by the scanner; stays closed as an approved false positive",
+    "evidence": {
+      "report_sha256": "fa57092554d4591862851b7d541ab00b1d3c514d16d956a03885928cb23931b6",
+      "installed": "2.10.4-1.amzn2023.0.6",
+      "db_updated_at": "2026-12-16T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0003",
+    "asset_id": "i-0demo00000000002",
+    "weakness_id": "CVE-0000-1006",
+    "action": "still-open",
+    "reason": "still present in today's scan",
+    "evidence": {
+      "report_sha256": "3ac1032148e4121214f69610dca289f98633dbcd2f7e958dd17d91336721db11",
+      "installed": "1:8.9p1-3ubuntu0.10",
+      "db_updated_at": "2026-12-16T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0007",
+    "asset_id": "ecs/acme-prod/web",
+    "weakness_id": "CVE-0000-1002",
+    "action": "still-open",
+    "reason": "still present in today's scan",
+    "evidence": {
+      "report_sha256": "82569b1e67892e56dbe29cd17a2e7d2b93d2f87998f2800ee8c843e3cede3c5d",
+      "installed": "1:1.2.13.dfsg-1",
+      "db_updated_at": "2026-12-16T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0009",
+    "asset_id": "ecs/acme-prod/api",
+    "weakness_id": "CVE-0000-1004",
+    "action": "still-open",
+    "reason": "still present in today's scan",
+    "evidence": {
+      "report_sha256": "9e2811083e58c63993345055c1fb2dc2319d906589531cbd5a480c96f90b210a",
+      "installed": "3.11.2-6",
+      "db_updated_at": "2026-12-16T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0008",
+    "asset_id": "ecs/acme-prod/api",
+    "weakness_id": "CVE-0000-1003",
+    "action": "closed",
+    "reason": "libcurl4 upgraded 7.88.1-10+deb12u5 -> 7.88.1-10+deb12u8",
+    "evidence": {
+      "report_sha256": "9e2811083e58c63993345055c1fb2dc2319d906589531cbd5a480c96f90b210a",
+      "db_updated_at": "2026-12-16T00:10:00Z",
+      "package": "libcurl4",
+      "version_at_detection": "7.88.1-10+deb12u5",
+      "version_now": "7.88.1-10+deb12u8",
+      "deployed_digest": "b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3"
+    },
+    "naive_would_close": true
+  },
+  {
+    "poam_id": "V-0010",
+    "asset_id": "ecs/acme-prod/worker",
+    "weakness_id": "CVE-0000-1005",
+    "action": "unverified",
+    "reason": "UNVERIFIED: vulnerability DB from 2026-12-12T00:10:00Z is older than 48h",
+    "evidence": {
+      "scan_status": "stale-db"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0011",
+    "asset_id": "ecs/acme-prod/worker",
+    "weakness_id": "CVE-0000-1010",
+    "action": "unverified",
+    "reason": "UNVERIFIED: vulnerability DB from 2026-12-12T00:10:00Z is older than 48h",
+    "evidence": {
+      "scan_status": "stale-db"
+    },
+    "naive_would_close": true
+  },
+  {
+    "poam_id": "V-0004",
+    "asset_id": "i-0demo00000000002",
+    "weakness_id": "CVE-0000-1007",
+    "action": "unverified",
+    "reason": "UNVERIFIED: finding missing but sudo is still 1.9.9-1ubuntu2.4; likely a scanner/advisory change, needs review",
+    "evidence": {
+      "report_sha256": "3ac1032148e4121214f69610dca289f98633dbcd2f7e958dd17d91336721db11",
+      "db_updated_at": "2026-12-16T00:10:00Z",
+      "package": "sudo",
+      "version_at_detection": "1.9.9-1ubuntu2.4",
+      "version_now": "1.9.9-1ubuntu2.4"
+    },
+    "naive_would_close": true
+  },
+  {
+    "poam_id": "V-0005",
+    "asset_id": "i-0demo00000000003",
+    "weakness_id": "CVE-0000-1006",
+    "action": "closed",
+    "reason": "openssh-server upgraded 1:8.9p1-3ubuntu0.10 -> 1:8.9p1-3ubuntu0.11",
+    "evidence": {
+      "report_sha256": "00ab3b719654f63c8a775e725ef00b1a42a7f3e44a271eff25ca06350eb6e63c",
+      "db_updated_at": "2026-12-16T00:10:00Z",
+      "package": "openssh-server",
+      "version_at_detection": "1:8.9p1-3ubuntu0.10",
+      "version_now": "1:8.9p1-3ubuntu0.11"
+    },
+    "naive_would_close": true
+  },
+  {
+    "poam_id": "C-0012",
+    "asset_id": "i-0demo00000000003",
+    "weakness_id": "SCAN-COVERAGE",
+    "action": "closed",
+    "reason": "asset scanned successfully",
+    "evidence": {
+      "scan_status": "ok",
+      "report_sha256": "00ab3b719654f63c8a775e725ef00b1a42a7f3e44a271eff25ca06350eb6e63c"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "C-0013",
+    "asset_id": "i-0demo00000000004",
+    "weakness_id": "SCAN-COVERAGE",
+    "action": "closed",
+    "reason": "asset terminated",
+    "evidence": {
+      "scan_status": "not-scannable",
+      "report_sha256": ""
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "C-0014",
+    "asset_id": "ecs/acme-prod/api",
+    "weakness_id": "SCAN-COVERAGE",
+    "action": "closed",
+    "reason": "asset scanned successfully",
+    "evidence": {
+      "scan_status": "ok",
+      "report_sha256": "9e2811083e58c63993345055c1fb2dc2319d906589531cbd5a480c96f90b210a"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "C-0015",
+    "asset_id": "ecs/acme-prod/worker",
+    "weakness_id": "SCAN-COVERAGE",
+    "action": "opened",
+    "reason": "vulnerability DB from 2026-12-12T00:10:00Z is older than 48h",
+    "evidence": {
+      "scan_status": "stale-db"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0002",
+    "asset_id": "i-0demo00000000001",
+    "weakness_id": "CVE-0000-1009",
+    "action": "deviation-expired",
+    "reason": "false positive (xmllint binary is not installed; libxml2 is only a library dependency) expired on 2026-12-15; item is back to its original treatment",
+    "evidence": {},
+    "naive_would_close": false
+  }
+]

@@ -1,0 +1,4 @@
+asset_id,vuln_id,kind,adjusted_risk,rationale,approver,approved_on,expires_on
+i-0demo00000000001,CVE-0000-1009,false_positive,,xmllint binary is not installed; libxml2 is only a library dependency,Dana Whitfield (ISSO),2026-12-14,2026-12-15
+i-0demo00000000001,CVE-0000-1008,operational_requirement,,kernel update needs a maintenance window for the bastion,Dana Whitfield (ISSO),2026-12-14,2027-03-14
+ecs/acme-prod/web,CVE-0000-1002,risk_adjustment,Low,inflateGetHeader is not reachable from nginx,,,

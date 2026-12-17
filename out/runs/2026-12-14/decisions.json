@@ -1,0 +1,159 @@
+[
+  {
+    "poam_id": "V-0001",
+    "asset_id": "i-0demo00000000001",
+    "weakness_id": "CVE-0000-1008",
+    "action": "opened",
+    "reason": "MEDIUM finding detected; due in 90 days",
+    "evidence": {
+      "report_sha256": "0102c131e1fd32e44d85ed3dcacc888674491a051f2e0466e3b9ffec97da1e65",
+      "installed": "6.1.112-122.189.amzn2023",
+      "db_updated_at": "2026-12-14T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0002",
+    "asset_id": "i-0demo00000000001",
+    "weakness_id": "CVE-0000-1009",
+    "action": "opened",
+    "reason": "HIGH finding detected; due in 30 days",
+    "evidence": {
+      "report_sha256": "0102c131e1fd32e44d85ed3dcacc888674491a051f2e0466e3b9ffec97da1e65",
+      "installed": "2.10.4-1.amzn2023.0.6",
+      "db_updated_at": "2026-12-14T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0003",
+    "asset_id": "i-0demo00000000002",
+    "weakness_id": "CVE-0000-1006",
+    "action": "opened",
+    "reason": "HIGH finding detected; due in 30 days",
+    "evidence": {
+      "report_sha256": "da1dcf7e3fa33d47c70e038d11a90889f7d6404d7776c789be5978e8c0cce82c",
+      "installed": "1:8.9p1-3ubuntu0.10",
+      "db_updated_at": "2026-12-14T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0004",
+    "asset_id": "i-0demo00000000002",
+    "weakness_id": "CVE-0000-1007",
+    "action": "opened",
+    "reason": "MEDIUM finding detected; due in 90 days",
+    "evidence": {
+      "report_sha256": "da1dcf7e3fa33d47c70e038d11a90889f7d6404d7776c789be5978e8c0cce82c",
+      "installed": "1.9.9-1ubuntu2.4",
+      "db_updated_at": "2026-12-14T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0005",
+    "asset_id": "i-0demo00000000003",
+    "weakness_id": "CVE-0000-1006",
+    "action": "opened",
+    "reason": "HIGH finding detected; due in 30 days",
+    "evidence": {
+      "report_sha256": "3f2e3b2068a11a37576521e31c7746c845be1a1e4dcd235e3859d35150999cca",
+      "installed": "1:8.9p1-3ubuntu0.10",
+      "db_updated_at": "2026-12-14T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0006",
+    "asset_id": "ecs/acme-prod/web",
+    "weakness_id": "CVE-0000-1001",
+    "action": "opened",
+    "reason": "HIGH finding detected; due in 30 days",
+    "evidence": {
+      "report_sha256": "f0caae2c4a0015650e4f2fbb38d2cba7ab8f7ef4e31c0c97b5efd3f44829029d",
+      "installed": "3.0.13-1~deb12u1",
+      "db_updated_at": "2026-12-14T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0007",
+    "asset_id": "ecs/acme-prod/web",
+    "weakness_id": "CVE-0000-1002",
+    "action": "opened",
+    "reason": "MEDIUM finding detected; due in 90 days",
+    "evidence": {
+      "report_sha256": "f0caae2c4a0015650e4f2fbb38d2cba7ab8f7ef4e31c0c97b5efd3f44829029d",
+      "installed": "1:1.2.13.dfsg-1",
+      "db_updated_at": "2026-12-14T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0008",
+    "asset_id": "ecs/acme-prod/api",
+    "weakness_id": "CVE-0000-1003",
+    "action": "opened",
+    "reason": "CRITICAL finding detected; due in 30 days",
+    "evidence": {
+      "report_sha256": "f0b0153b4e55f2016cbb9c478042cfef2ab679c1583a954dec98d0781a2ea1e8",
+      "installed": "7.88.1-10+deb12u5",
+      "db_updated_at": "2026-12-14T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0009",
+    "asset_id": "ecs/acme-prod/api",
+    "weakness_id": "CVE-0000-1004",
+    "action": "opened",
+    "reason": "MEDIUM finding detected; due in 90 days",
+    "evidence": {
+      "report_sha256": "f0b0153b4e55f2016cbb9c478042cfef2ab679c1583a954dec98d0781a2ea1e8",
+      "installed": "3.11.2-6",
+      "db_updated_at": "2026-12-14T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0010",
+    "asset_id": "ecs/acme-prod/worker",
+    "weakness_id": "CVE-0000-1005",
+    "action": "opened",
+    "reason": "LOW finding detected; due in 180 days",
+    "evidence": {
+      "report_sha256": "fe581e4ce52c0f5f492b0c6dc3a31831463505a2fcefd34733809bc575f629fd",
+      "installed": "1.2.4-r2",
+      "db_updated_at": "2026-12-14T00:10:00Z"
+    },
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0002",
+    "asset_id": "i-0demo00000000001",
+    "weakness_id": "CVE-0000-1009",
+    "action": "deviation-applied",
+    "reason": "false positive (xmllint binary is not installed; libxml2 is only a library dependency), approved by Dana Whitfield (ISSO) on 2026-12-14",
+    "evidence": {},
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0001",
+    "asset_id": "i-0demo00000000001",
+    "weakness_id": "CVE-0000-1008",
+    "action": "deviation-applied",
+    "reason": "operational requirement (kernel update needs a maintenance window for the bastion), approved by Dana Whitfield (ISSO) on 2026-12-14",
+    "evidence": {},
+    "naive_would_close": false
+  },
+  {
+    "poam_id": "V-0007",
+    "asset_id": "ecs/acme-prod/web",
+    "weakness_id": "CVE-0000-1002",
+    "action": "deviation-ignored",
+    "reason": "risk adjustment (inflateGetHeader is not reachable from nginx) has no approver, so it is not applied",
+    "evidence": {},
+    "naive_would_close": false
+  }
+]

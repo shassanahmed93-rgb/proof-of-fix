@@ -1,0 +1,51 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-12-15T06:20:00Z",
+  "ArtifactName": "123456789012.dkr.ecr.us-east-1.amazonaws.com/acme-web@sha256:a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
+  "ArtifactType": "container_image",
+  "Metadata": {
+    "OS": {
+      "Family": "debian",
+      "Name": "12.5"
+    },
+    "RepoDigests": [
+      "123456789012.dkr.ecr.us-east-1.amazonaws.com/acme-web@sha256:a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2"
+    ]
+  },
+  "Results": [
+    {
+      "Target": "123456789012.dkr.ecr.us-east-1.amazonaws.com/acme-web@sha256:a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2 (debian 12.5)",
+      "Class": "os-pkgs",
+      "Type": "debian",
+      "Packages": [
+        {
+          "Name": "libc6",
+          "Version": "2.36-9+deb12u7"
+        },
+        {
+          "Name": "nginx",
+          "Version": "1.24.0-2"
+        },
+        {
+          "Name": "openssl",
+          "Version": "3.0.15-1~deb12u1"
+        },
+        {
+          "Name": "zlib1g",
+          "Version": "1:1.2.13.dfsg-1"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-0000-1002",
+          "PkgName": "zlib1g",
+          "InstalledVersion": "1:1.2.13.dfsg-1",
+          "FixedVersion": "",
+          "Severity": "MEDIUM",
+          "Title": "zlib: heap overread in inflateGetHeader",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-1002"
+        }
+      ]
+    }
+  ]
+}

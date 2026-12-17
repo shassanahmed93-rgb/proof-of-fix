@@ -1,0 +1,435 @@
+{
+  "plan-of-action-and-milestones": {
+    "uuid": "f1e78805-d4ac-5bf9-af01-40ac4995d428",
+    "metadata": {
+      "title": "Demo system POA&M",
+      "last-modified": "2026-12-14T00:00:00Z",
+      "version": "2026-12-14",
+      "oscal-version": "1.1.2"
+    },
+    "risks": [
+      {
+        "uuid": "75703730-79d4-545e-8d06-6e873fa45267",
+        "title": "kernel: use-after-free in netfilter",
+        "description": "kernel 6.1.112-122.189.amzn2023 is affected by CVE-0000-1008.",
+        "statement": "present in today's scan",
+        "status": "open",
+        "props": [
+          {
+            "name": "risk-rating",
+            "value": "Moderate"
+          },
+          {
+            "name": "poam-id",
+            "value": "V-0001"
+          }
+        ],
+        "deadline": "2027-03-14T23:59:59Z"
+      },
+      {
+        "uuid": "7e9d249a-481b-5089-87b2-7313419e2cbf",
+        "title": "libxml2: XXE in xmllint",
+        "description": "libxml2 2.10.4-1.amzn2023.0.6 is affected by CVE-0000-1009.",
+        "statement": "closed with evidence",
+        "status": "closed",
+        "props": [
+          {
+            "name": "risk-rating",
+            "value": "High"
+          },
+          {
+            "name": "poam-id",
+            "value": "V-0002"
+          }
+        ],
+        "deadline": "2027-01-13T23:59:59Z"
+      },
+      {
+        "uuid": "8152a442-eb5e-5e8a-a684-dbde8e028fc5",
+        "title": "openssh: race condition in signal handler",
+        "description": "openssh-server 1:8.9p1-3ubuntu0.10 is affected by CVE-0000-1006.",
+        "statement": "present in today's scan",
+        "status": "open",
+        "props": [
+          {
+            "name": "risk-rating",
+            "value": "High"
+          },
+          {
+            "name": "poam-id",
+            "value": "V-0003"
+          }
+        ],
+        "deadline": "2027-01-13T23:59:59Z"
+      },
+      {
+        "uuid": "6e9af757-566a-5969-8e54-2e48691c6b65",
+        "title": "sudo: host option bypass",
+        "description": "sudo 1.9.9-1ubuntu2.4 is affected by CVE-0000-1007.",
+        "statement": "present in today's scan",
+        "status": "open",
+        "props": [
+          {
+            "name": "risk-rating",
+            "value": "Moderate"
+          },
+          {
+            "name": "poam-id",
+            "value": "V-0004"
+          }
+        ],
+        "deadline": "2027-03-14T23:59:59Z"
+      },
+      {
+        "uuid": "03bd4fcc-a87e-53bf-9263-4c7766693ee2",
+        "title": "openssh: race condition in signal handler",
+        "description": "openssh-server 1:8.9p1-3ubuntu0.10 is affected by CVE-0000-1006.",
+        "statement": "present in today's scan",
+        "status": "open",
+        "props": [
+          {
+            "name": "risk-rating",
+            "value": "High"
+          },
+          {
+            "name": "poam-id",
+            "value": "V-0005"
+          }
+        ],
+        "deadline": "2027-01-13T23:59:59Z"
+      },
+      {
+        "uuid": "6f57479b-8d69-5f36-a2f2-4b0a3d51cf97",
+        "title": "openssl: crafted certificate causes excessive memory use",
+        "description": "openssl 3.0.13-1~deb12u1 is affected by CVE-0000-1001.",
+        "statement": "present in today's scan",
+        "status": "open",
+        "props": [
+          {
+            "name": "risk-rating",
+            "value": "High"
+          },
+          {
+            "name": "poam-id",
+            "value": "V-0006"
+          }
+        ],
+        "deadline": "2027-01-13T23:59:59Z"
+      },
+      {
+        "uuid": "eed73619-6e04-59c7-85cc-a7a59720172b",
+        "title": "zlib: heap overread in inflateGetHeader",
+        "description": "zlib1g 1:1.2.13.dfsg-1 is affected by CVE-0000-1002.",
+        "statement": "present in today's scan",
+        "status": "open",
+        "props": [
+          {
+            "name": "risk-rating",
+            "value": "Moderate"
+          },
+          {
+            "name": "poam-id",
+            "value": "V-0007"
+          }
+        ],
+        "deadline": "2027-03-14T23:59:59Z"
+      },
+      {
+        "uuid": "dc692eb9-630e-53dd-88e9-6e6505faf836",
+        "title": "curl: SOCKS5 heap overflow",
+        "description": "libcurl4 7.88.1-10+deb12u5 is affected by CVE-0000-1003.",
+        "statement": "present in today's scan",
+        "status": "open",
+        "props": [
+          {
+            "name": "risk-rating",
+            "value": "High"
+          },
+          {
+            "name": "poam-id",
+            "value": "V-0008"
+          }
+        ],
+        "deadline": "2027-01-13T23:59:59Z"
+      },
+      {
+        "uuid": "c5221148-99aa-5d27-b014-82e351913a56",
+        "title": "python: tarfile path traversal",
+        "description": "python3.11 3.11.2-6 is affected by CVE-0000-1004.",
+        "statement": "present in today's scan",
+        "status": "open",
+        "props": [
+          {
+            "name": "risk-rating",
+            "value": "Moderate"
+          },
+          {
+            "name": "poam-id",
+            "value": "V-0009"
+          }
+        ],
+        "deadline": "2027-03-14T23:59:59Z"
+      },
+      {
+        "uuid": "0dffeb14-be80-507d-9c44-b67f769101d9",
+        "title": "musl: iconv out-of-bounds write",
+        "description": "musl 1.2.4-r2 is affected by CVE-0000-1005.",
+        "statement": "present in today's scan",
+        "status": "open",
+        "props": [
+          {
+            "name": "risk-rating",
+            "value": "Low"
+          },
+          {
+            "name": "poam-id",
+            "value": "V-0010"
+          }
+        ],
+        "deadline": "2027-06-12T23:59:59Z"
+      }
+    ],
+    "poam-items": [
+      {
+        "uuid": "61444238-8538-563c-a55e-01274bc7621f",
+        "title": "kernel: use-after-free in netfilter",
+        "description": "kernel 6.1.112-122.189.amzn2023 is affected by CVE-0000-1008.",
+        "props": [
+          {
+            "name": "POAM-ID",
+            "value": "V-0001"
+          },
+          {
+            "name": "asset-id",
+            "value": "i-0demo00000000001"
+          },
+          {
+            "name": "controls",
+            "value": "RA-5, SI-2"
+          }
+        ],
+        "related-risks": [
+          {
+            "risk-uuid": "75703730-79d4-545e-8d06-6e873fa45267"
+          }
+        ]
+      },
+      {
+        "uuid": "23fdf2a5-70f9-52e5-8553-5180b998d39c",
+        "title": "libxml2: XXE in xmllint",
+        "description": "libxml2 2.10.4-1.amzn2023.0.6 is affected by CVE-0000-1009.",
+        "props": [
+          {
+            "name": "POAM-ID",
+            "value": "V-0002"
+          },
+          {
+            "name": "asset-id",
+            "value": "i-0demo00000000001"
+          },
+          {
+            "name": "controls",
+            "value": "RA-5, SI-2"
+          }
+        ],
+        "related-risks": [
+          {
+            "risk-uuid": "7e9d249a-481b-5089-87b2-7313419e2cbf"
+          }
+        ]
+      },
+      {
+        "uuid": "8171b7f5-4ed2-50a1-8900-42a8e850ac0e",
+        "title": "openssh: race condition in signal handler",
+        "description": "openssh-server 1:8.9p1-3ubuntu0.10 is affected by CVE-0000-1006.",
+        "props": [
+          {
+            "name": "POAM-ID",
+            "value": "V-0003"
+          },
+          {
+            "name": "asset-id",
+            "value": "i-0demo00000000002"
+          },
+          {
+            "name": "controls",
+            "value": "RA-5, SI-2"
+          }
+        ],
+        "related-risks": [
+          {
+            "risk-uuid": "8152a442-eb5e-5e8a-a684-dbde8e028fc5"
+          }
+        ]
+      },
+      {
+        "uuid": "a24e2cb3-6de1-5adc-9235-ca132eb30fc0",
+        "title": "sudo: host option bypass",
+        "description": "sudo 1.9.9-1ubuntu2.4 is affected by CVE-0000-1007.",
+        "props": [
+          {
+            "name": "POAM-ID",
+            "value": "V-0004"
+          },
+          {
+            "name": "asset-id",
+            "value": "i-0demo00000000002"
+          },
+          {
+            "name": "controls",
+            "value": "RA-5, SI-2"
+          }
+        ],
+        "related-risks": [
+          {
+            "risk-uuid": "6e9af757-566a-5969-8e54-2e48691c6b65"
+          }
+        ]
+      },
+      {
+        "uuid": "02552f14-0550-5bce-a108-bc4c8b42b9c0",
+        "title": "openssh: race condition in signal handler",
+        "description": "openssh-server 1:8.9p1-3ubuntu0.10 is affected by CVE-0000-1006.",
+        "props": [
+          {
+            "name": "POAM-ID",
+            "value": "V-0005"
+          },
+          {
+            "name": "asset-id",
+            "value": "i-0demo00000000003"
+          },
+          {
+            "name": "controls",
+            "value": "RA-5, SI-2"
+          }
+        ],
+        "related-risks": [
+          {
+            "risk-uuid": "03bd4fcc-a87e-53bf-9263-4c7766693ee2"
+          }
+        ]
+      },
+      {
+        "uuid": "df1ca048-a64b-5e38-9ca9-aaef28c30bd7",
+        "title": "openssl: crafted certificate causes excessive memory use",
+        "description": "openssl 3.0.13-1~deb12u1 is affected by CVE-0000-1001.",
+        "props": [
+          {
+            "name": "POAM-ID",
+            "value": "V-0006"
+          },
+          {
+            "name": "asset-id",
+            "value": "ecs/acme-prod/web"
+          },
+          {
+            "name": "controls",
+            "value": "RA-5, SI-2"
+          }
+        ],
+        "related-risks": [
+          {
+            "risk-uuid": "6f57479b-8d69-5f36-a2f2-4b0a3d51cf97"
+          }
+        ]
+      },
+      {
+        "uuid": "3bb147ef-ba9d-5da2-9563-fdbb16ae6478",
+        "title": "zlib: heap overread in inflateGetHeader",
+        "description": "zlib1g 1:1.2.13.dfsg-1 is affected by CVE-0000-1002.",
+        "props": [
+          {
+            "name": "POAM-ID",
+            "value": "V-0007"
+          },
+          {
+            "name": "asset-id",
+            "value": "ecs/acme-prod/web"
+          },
+          {
+            "name": "controls",
+            "value": "RA-5, SI-2"
+          }
+        ],
+        "related-risks": [
+          {
+            "risk-uuid": "eed73619-6e04-59c7-85cc-a7a59720172b"
+          }
+        ]
+      },
+      {
+        "uuid": "0c394621-c274-5ff4-9c76-e760d824197e",
+        "title": "curl: SOCKS5 heap overflow",
+        "description": "libcurl4 7.88.1-10+deb12u5 is affected by CVE-0000-1003.",
+        "props": [
+          {
+            "name": "POAM-ID",
+            "value": "V-0008"
+          },
+          {
+            "name": "asset-id",
+            "value": "ecs/acme-prod/api"
+          },
+          {
+            "name": "controls",
+            "value": "RA-5, SI-2"
+          }
+        ],
+        "related-risks": [
+          {
+            "risk-uuid": "dc692eb9-630e-53dd-88e9-6e6505faf836"
+          }
+        ]
+      },
+      {
+        "uuid": "578091c8-1af9-5a61-99b5-646e85ab53fa",
+        "title": "python: tarfile path traversal",
+        "description": "python3.11 3.11.2-6 is affected by CVE-0000-1004.",
+        "props": [
+          {
+            "name": "POAM-ID",
+            "value": "V-0009"
+          },
+          {
+            "name": "asset-id",
+            "value": "ecs/acme-prod/api"
+          },
+          {
+            "name": "controls",
+            "value": "RA-5, SI-2"
+          }
+        ],
+        "related-risks": [
+          {
+            "risk-uuid": "c5221148-99aa-5d27-b014-82e351913a56"
+          }
+        ]
+      },
+      {
+        "uuid": "e9720e5c-8b3f-563b-8813-59a762ec85cf",
+        "title": "musl: iconv out-of-bounds write",
+        "description": "musl 1.2.4-r2 is affected by CVE-0000-1005.",
+        "props": [
+          {
+            "name": "POAM-ID",
+            "value": "V-0010"
+          },
+          {
+            "name": "asset-id",
+            "value": "ecs/acme-prod/worker"
+          },
+          {
+            "name": "controls",
+            "value": "RA-5, SI-2"
+          }
+        ],
+        "related-risks": [
+          {
+            "risk-uuid": "0dffeb14-be80-507d-9c44-b67f769101d9"
+          }
+        ]
+      }
+    ]
+  }
+}

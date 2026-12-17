@@ -1,0 +1,72 @@
+[
+  {
+    "asset_id": "acme-prod-db",
+    "status": "not-scannable",
+    "reason": "RDS instance (available): provider-managed or not running",
+    "report_sha256": "",
+    "db_updated_at": ""
+  },
+  {
+    "asset_id": "ecs/acme-prod/api",
+    "status": "ok",
+    "reason": "scan succeeded",
+    "report_sha256": "9e2811083e58c63993345055c1fb2dc2319d906589531cbd5a480c96f90b210a",
+    "db_updated_at": "2026-12-16T00:10:00Z"
+  },
+  {
+    "asset_id": "ecs/acme-prod/web",
+    "status": "ok",
+    "reason": "scan succeeded",
+    "report_sha256": "82569b1e67892e56dbe29cd17a2e7d2b93d2f87998f2800ee8c843e3cede3c5d",
+    "db_updated_at": "2026-12-16T00:10:00Z"
+  },
+  {
+    "asset_id": "ecs/acme-prod/worker",
+    "status": "stale-db",
+    "reason": "vulnerability DB from 2026-12-12T00:10:00Z is older than 48h",
+    "report_sha256": "935a0f20b67ae5496878d6dae1188f6a7f601ba7a30b413b56885b8131383c5a",
+    "db_updated_at": "2026-12-12T00:10:00Z"
+  },
+  {
+    "asset_id": "elb/acme-prod-alb",
+    "status": "not-scannable",
+    "reason": "Load balancer (active): provider-managed or not running",
+    "report_sha256": "",
+    "db_updated_at": ""
+  },
+  {
+    "asset_id": "i-0demo00000000001",
+    "status": "ok",
+    "reason": "scan succeeded",
+    "report_sha256": "fa57092554d4591862851b7d541ab00b1d3c514d16d956a03885928cb23931b6",
+    "db_updated_at": "2026-12-16T00:10:00Z"
+  },
+  {
+    "asset_id": "i-0demo00000000002",
+    "status": "ok",
+    "reason": "scan succeeded",
+    "report_sha256": "3ac1032148e4121214f69610dca289f98633dbcd2f7e958dd17d91336721db11",
+    "db_updated_at": "2026-12-16T00:10:00Z"
+  },
+  {
+    "asset_id": "i-0demo00000000003",
+    "status": "ok",
+    "reason": "scan succeeded",
+    "report_sha256": "00ab3b719654f63c8a775e725ef00b1a42a7f3e44a271eff25ca06350eb6e63c",
+    "db_updated_at": "2026-12-16T00:10:00Z"
+  },
+  {
+    "asset_id": "i-0demo00000000004",
+    "status": "not-scannable",
+    "reason": "EC2 instance (terminated): provider-managed or not running",
+    "report_sha256": "",
+    "db_updated_at": ""
+  },
+  {
+    "asset_id": "s3/acme-prod-uploads",
+    "status": "not-scannable",
+    "reason": "S3 bucket (active): provider-managed or not running",
+    "report_sha256": "",
+    "db_updated_at": ""
+  }
+]
